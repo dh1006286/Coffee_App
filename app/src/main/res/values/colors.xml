@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+<!--    Forest theme-->
+    <color name="forest_primary">#3B4D35</color>
+    <color name="forest_secondary">#3B341F</color>
+    <color name="forest_background">#B2C9AB</color>
+
+
+    <color name="classic_primary">#EBE1AB</color>
+    <color name="classic_secondary">#F3F3E1</color>
+    <color name="classic_background">#A7A284</color>
+
+</resources>

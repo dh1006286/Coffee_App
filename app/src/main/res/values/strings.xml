@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">CampusCoffeeOrder</string>
+    <string name="campus_coffee">Campus Coffee</string>
+    <string name="customer_name">Customer Name:</string>
+    <string name="large">Large</string>
+    <string name="medium">Medium</string>
+    <string name="small">Small</string>
+    <string name="your_name">Your Name</string>
+    <string name="drink_size">Drink Size</string>
+    <string name="submit">Submit</string>
+    <string name="hello_world">Hello World</string>
+    <string name="type_of_coffee">Type of Coffee</string>
+    <string name="coffee_cup">Coffee cup</string>
+</resources>
