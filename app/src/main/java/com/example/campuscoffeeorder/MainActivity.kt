@@ -35,7 +35,7 @@ class MainActivity : AppCompatActivity() {
 
             if (customerName.text.length == 0)
             {
-                val message = "Enter a Name"
+                val message = "Enter A Name"
                 Toast.makeText(this, message, Toast.LENGTH_LONG).show()
             }
             else {
